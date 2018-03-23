@@ -48,3 +48,10 @@ input( )-----只能接收“数字”的输入，在对待纯数字输入时具�
 2、在python3.x中raw_input( )和input( )进行了整合，去除了raw_input( )，仅保留了input( )函数，其接收任意任性输入，将所有输入默认为字符串处理，并返回字符串类型。
 
 3.python是通过缩进来判断程序块儿的，前面的空格可能会导致报错。
+
+3与2相比的差异来说，还有：
+* 打开文件不再支持 file 方法，只能用 open
+* range不再返回列表，而是一个可迭代的range对象
+* 除法 / 不再是整除，而是得到浮点数，整除需要用双斜杠 //
+* urllib和urllib2合并成了urllib，常用的urllib2.urlopen()变成了urllib.request.urlopen()
+* 字符串及编码相关有大变动，简单来说就是原来的str变成了新的bytes，原来的unicode变成了新的str。
