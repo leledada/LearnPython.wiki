@@ -55,3 +55,15 @@ input( )-----只能接收“数字”的输入，在对待纯数字输入时具�
 * 除法 / 不再是整除，而是得到浮点数，整除需要用双斜杠 //
 * urllib和urllib2合并成了urllib，常用的urllib2.urlopen()变成了urllib.request.urlopen()
 * 字符串及编码相关有大变动，简单来说就是原来的str变成了新的bytes，原来的unicode变成了新的str。
+
+
+python2 到 python3 转换工具 2to3
+windows系统下的使用方法：
+　　（1）将python安装包下的Tools/Scripts下面的2to3.py拷贝到需要转换文件目录中。
+　　（2）dos切换到需要转换的文件目录下，运行命令2to3.py test.py
+　　　　可打印test.py，在python2与python3的差异。
+　　（3）dos切换到需要转换的文件目录下，运行命令2to3.py -w test.py
+　　　　将test.py备份为test.py.bak文件
+　　　　test.py将相应的格式及相应包改写为python3
+
+参考连接： https://www.cnblogs.com/todayisafineday/p/5656429.html
